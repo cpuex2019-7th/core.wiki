@@ -1,17 +1,22 @@
 # FPU なしで動く命令
 
+フィボナッチに向けて実装する命令
+```
+ADD: Add
+ADDI: Add by Immediate
+SUB: Sub
+LW: Load Word
+SW: Store Word
+BEQ: Branch on Equal
+BNE: Branch on Not Equal
+BLT: Branch on Less than
+```
+
+その後実装する命令 (?)
 ```
 LUI: Load Upper Immediate
 JAL: Jump And Link by Immediate
 JALR: Jump And Link by Register
-BEQ: Branch on Equal
-BNE: Branch on Not Equal
-BLT: Branch on Less than
-LW: Load Word
-SW: Store Word
-ADDI: Add by Immediate
-ADD: Add
-SUB: Sub
 SLLI: Shift Left Logically by Immediate
 SRAI: Shift Right Arithmatically by Immediate
 ```
