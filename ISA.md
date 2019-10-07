@@ -54,15 +54,14 @@ remu
 ```
 FLW: Floating-point Load Word
 FSW: Floating-point Store Word
-FADDS: Floating-point Add
-FSUBS: Floating-point Sub
-FMULS: Floating-point Multiply
-FDIVS: Floating-point Divide
-FSQRTS: Floating-point Square-Root
-FEQS: FLoating-point Equal Setting
-FLES: Floating-point Less-or-Equal Setting
-FSGNJXS: Floating-point Sign-Injection in Xor
-FMVSX: Move to Floating-point register from Integer register
-FCVTWS: Convert to Integer register from Floating-point register
-FCVTSW: Convert to Floating-point register from Integer register
+FMV.X.S: Move to Floating-point register from Integer register
+FADD.S: Floating-point Add
+FSUB.S: Floating-point Sub
+FMUL.S: Floating-point Multiply
+FDIV.S: Floating-point Divide
+FSQRT.S: Floating-point Square-Root
+FEQ.S: FLoating-point Equal Setting
+FLE.S: Floating-point Less-or-Equal Setting
+FCVT.W.S: Convert to Integer register from Floating-point register
+FCVT.S.W: Convert to Floating-point register from Integer register
 ```
