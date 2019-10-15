@@ -79,5 +79,6 @@ FSGNJX.S
 ```
 j ラベル … jal zero, ラベル
 li rd, imm[31:0] … rd に addi と lui で 32 bit 即値を入れる
+fneg rd, rs1 ... fsgnjn rd, rs1, rs1
 fabs rd, rs1 ... fsgnjx rd, rs1, rs1
 ```
