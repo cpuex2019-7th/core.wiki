@@ -72,3 +72,12 @@ FSGNJ.S
 FSGNJN.S
 FSGNJX.S 
 ```
+## ニーモニック
+
+アセンブラ側では以下のようなニーモニックを持っている。
+
+```
+j ラベル … jal zero, ラベル
+li rd, imm[31:0] … rd に addi と lui で 32 bit 即値を入れる
+fabs rd, rs1 ... fsgnjx rd, rs1, rs1
+```
