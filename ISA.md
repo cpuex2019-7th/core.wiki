@@ -1,7 +1,8 @@
-# FPU なしで動く実装済み命令
+# ISA
+以下の命令に対応している(する)。
 
+## rv32i サブセット
 ```
-// rv32i
 lui
 auipc
 jal
@@ -39,7 +40,10 @@ srl
 sra
 or
 and
-// rv32m
+```
+
+# rv32m
+```
 mul
 mulh
 mulhsu
@@ -50,7 +54,7 @@ rem
 remu
 ```
 
-# FPU が必要な命令
+## rv32f サブセット
 ```
 FLW: Floating-point Load Word
 FSW: Floating-point Store Word
@@ -64,4 +68,7 @@ FEQ.S: FLoating-point Equal Setting
 FLE.S: Floating-point Less-or-Equal Setting
 FCVT.W.S: Convert to Integer register from Floating-point register
 FCVT.S.W: Convert to Floating-point register from Integer register
+FSGNJ.S
+FSGNJN.S
+FSGNJX.S 
 ```
