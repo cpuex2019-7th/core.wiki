@@ -60,7 +60,7 @@ remu
 ```
 FLW: Floating-point Load Word
 FSW: Floating-point Store Word
-FMV.X.S: Move to Floating-point register from Integer register
+FMV.W.X: Move to Floating-point register from Integer register
 FADD.S: Floating-point Add
 FSUB.S: Floating-point Sub
 FMUL.S: Floating-point Multiply
